@@ -1,0 +1,4 @@
+nome;cpf;email;telefone;endereco;cidade;uf;data_nascimento;valor_divida;vencimento;status
+Maria Oliveira;52998224725;maria.oliveira@email.com;(11) 98888-1111;Rua das Flores, 100;São Paulo;SP;14/03/1988;1250,90;10/06/2026;pendente
+João Santos;15350946056;joao.santos@email.com;(21) 97777-2222;Av. Central, 25;Rio de Janeiro;RJ;22/09/1979;890,50;18/06/2026;negociando
+Ana Costa;11144477735;ana.costa@email.com;(31) 96666-3333;Rua Minas, 45;Belo Horizonte;MG;02/12/1992;4300,00;01/07/2026;pendente
